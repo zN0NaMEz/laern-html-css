@@ -1,0 +1,236 @@
+/* element selector */
+p {
+    color: rgb(198, 237, 238);
+    text-align: center;
+}
+
+/* class selector */
+.box1 {
+    width: 50px;
+    height: 50px;
+    background-color: black;
+    margin: 10px;
+}
+
+/* id selector */
+#box2 {
+    height: 50px;
+    width: 50px;
+    background-color: darkblue;
+    margin: 10px;
+}
+
+body {
+
+    /* background-color: darkslateblue;
+    background-image: url("img/pic.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: scroll; */
+    background-size: cover;
+
+    /* สามารถเขียนแบบบรรทัดเดียวได้ (ได้แค่ 5 ตัวนี้) มีลำดับตามนี้
+        1.color 
+        2.image
+        3.repeat
+        4.attachment 
+        5.position
+    */
+
+    background: url(img/pic.jpg) no-repeat scroll center;
+}
+
+.picture {
+    width: 600px;
+    height: 400px;
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/009/273/280/small_2x/concept-of-loneliness-and-disappointment-in-love-sad-man-sitting-element-of-the-picture-is-decorated-by-nasa-free-photo.jpg);
+    background-size: cover;
+}
+
+/* Border */
+.dotted {
+    border-style: dotted;
+    border-width: 6px;
+    border-color: burlywood;
+}
+
+.dashed {
+    border: 5px dashed burlywood;
+}
+
+.solid {
+    border-style: solid;
+    border-radius: 10px;
+}
+
+.double {
+    border-style: double;
+}
+
+.groove {
+    border-style: groove;
+}
+
+.ridge {
+    border-style: ridge;
+}
+
+.inset {
+    border-style: inset;
+}
+
+.outset {
+    border-style: outset;
+}
+
+.none {
+    border-style: none;
+}
+
+.hidden {
+    border-style: hidden;
+}
+
+.mix {
+    border-style: dotted dashed solid;
+}
+
+/* box model */
+.width {
+    width: 300px;
+    height: 150px;
+    background-color: rgb(205, 205, 205);
+    padding: 20px;
+    /*ีระยะห่างภายในล่อง*/
+    border: 10px solid rgb(0, 0, 0);
+    margin: 50px 30px 30px 30px;
+    font-family: "Kode Mono", monospace;
+}
+
+/* ลองตกแต่งข้อตวาม */
+@import url('https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+.text {
+    width: 300px;
+    height: 150px;
+    background-color: rgb(231, 228, 228);
+    color: rgb(255, 255, 255);
+    text-align: left;
+    /*ตำแหน่งข้อความ*/
+    text-indent: 15px;
+    text-shadow: 2px 2px 5px darkred;
+    font-family: "Kode Mono", monospace;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* ตาราง */
+table,
+th,
+td {
+    color: azure;
+    border: 1px solid blanchedalmond;
+}
+
+table{
+    width: 30%;
+    border-collapse: collapse;
+}
+
+th{
+    height: 50px;
+}
+td{
+    height: 20px;
+    text-align: center;
+    vertical-align: bottom;
+    padding: 10px;
+}
+
+tr:hover{
+    background-color: burlywood;
+}
+
+/* Display */
+.Block element{
+    display: inline;
+}
+.I{
+    color: blanchedalmond;
+    display: block; 
+    text-align: center;
+}
+.visbility{
+    width: 100px;
+    height: 100px;
+    background-color: aquamarine;
+    visibility: hidden;
+    /* display: none; */
+}
+
+/* Max width (width จะไม่ปรับขนาดตามหน้าจอ , Max width จะปรับตามขนาดหน้าจอ เวลาจอเล็กลง)*/
+.container{
+    max-width: 960px;
+    margin: 0 auto;
+    background-color: mediumpurple;
+}
+
+/* position */
+.con{
+    width: 100px;
+    height: 100px;
+    background-color: bisque;
+    /* position: static; */
+    position: relative;
+    /* position: fixed; */
+    /* position: absolute; */
+    /* position: sticky; */
+    top: 20px;
+    right: 20px;
+}
+
+/* Z index  (การจัด layer อะไรอยู่บน-ล่าง)*/
+.b1{
+    width: 100px;
+    height: 100px;
+    background-color: chocolate;
+    z-index: 0;
+    position: relative;
+}
+.b2{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(44, 21, 126);
+    position: relative;
+    bottom: 30px;
+    z-index: 1;
+}
+.b3{
+    width: 100px;
+    height: 100px;
+    background-color: brown;
+    position: relative;
+    bottom: 160px;
+    left: 20px;
+    z-index: 2;
+}
+
+/* over flow */
+.b4{
+    width: 200px;
+    height: 200px;
+    background-color: green;
+    overflow: scroll;
+}
+
+/* pseudo class ( : ) คือการกำหนดสถานะพิเศษ */
+.a1:hover{
+    background-color: rgb(156, 68, 121);
+}
+/* pseudo Element ( :: ) คือการกำหนดลักษณะเฉพาะส่วน */
+.a2::first-line{
+    color: brown;
+    font-size: 24px;
+    font-weight: bold;
+}

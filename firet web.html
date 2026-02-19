@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en"> <!-- -->
+
+<head>
+  <meta charset="UTF-8"> <!--ระบุการเข้ารหัสข้อความ แบบ UTF-8 (แสดงอัขระพิเศษได้ถุูกต้อง)-->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--ระบุอุปกรณ์ที่เชื่อมต่อเข้า่ชมเว็ป ทำให้เว็ปเปิดได้ทุกขนาดหน้าจอ-->
+  <title> laern web </title> <!--ชื่อเว็ปไซต์ -->
+
+  <!--ใช้จุดในการอ้างอิง class / ใช้ # ในการเข้าถึงไอดี -->
+  <style>
+    .container {
+      width: 960px;
+      margin: 0 auto;
+      background-color: darkgrey;
+
+      .box {
+        width: 100px;
+        height: 100px;
+        margin: 10px;
+        background-color: rgb(167, 158, 235);
+      }
+    }
+
+    #mybox {
+      width: 100px;
+      height: 100px;
+      background-color: bisque;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!--Learn html-->
+
+  <h1> hi </h1> <!-- หัวข้อเรื่อง -->
+  <h3> hi </h3>
+  <h4> hi </h4>
+  <h6> hi </h6>
+  <p>
+    Lorem ipsum dolor, sit amet consectetur adipisicing e lit. Dolore rerum quis blanditiis ipsa beatae tempore, rem
+    pariatur facilis quo laudantium cupiditate voluptate voluptatibus, eos molestiae ratione totam quasi! Fugiat, atque?
+  </p> <!-- คำอธิบาย เขียนยาวเต็มหน้าแล้วค่อยขี้นบรรทัดใหม่ -->
+
+  <p>
+    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolore rerum quis blanditiis ipsa beatae tempore, rem
+    pariatur facilis quo laudantium cupiditate voluptate voluptatibus, eos molestiae ratione totam quasi! Fugiat, atque?
+  </p>
+
+  <p>
+    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolore rerum quis blanditiis ipsa beatae tempore, rem
+    pariatur facilis quo laudantium cupiditate voluptate voluptatibus, eos molestiae ratione totam quasi! Fugiat, atque?
+  </p>
+  <a href="https://www.youtube.com/watch?v=leihudXxqAY" target="_blank">แหล่งที่เรียน</a>
+  <!--การลิ้งกับเว็ปไซต์อื่นๆ target=_blank ใช้กำหนดเปิดลิ้งใน tab ใหม่ -->
+  <a href="about.html">go to about page</a> <!-- ลิ้งกับไฟล์ที่เราสร้างได้ -->
+  <a href="learn_CSS.html">go to learn CSS page</a>
+
+  <img width="40" height="50" src="https://cdn-icons-png.flaticon.com/512/1088/1088537.png" alt="รูปภาพ">
+  <!--src link รูปภาพ , alt คำอธิบายรูปภาพ ,width/height ความยาว/ความสูง-->
+  <img width="120" height="50" src="img/ยาง.jpg" alt="รูปยาง"> <!--img เป็น Self closing tag ไม่จำเป็นต้องมี tag ปิด-->
+
+  <table> <!--ทำตาราง-->
+    <tr> <!--ROW-->
+      <th> ID </th> <!--Colume-->
+      <th> NAME </th>
+      <th> AGE </th>
+    </tr>
+    <tr> <!--Row data-->
+      <td>1</td> <!--match กับแต่ละ colume-->
+      <td>John</td>
+      <td>25</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Mr.A</td>
+      <td>40</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Mr.B</td>
+      <td>35</td>
+    </tr>
+  </table>
+
+  <!-- Unorder list (list ที่ไม่มีตัวเลขเรียงลำดับ) -->
+  <ul>
+    <li>coffee</li>
+    <li>tea</li>
+    <li>milk</li>
+  </ul>
+  <!-- order list (ตัวเลขเรียงลำดับ)-->
+  <ol>
+    <li>coffee</li>
+    <li>tea</li>
+    <li>milk</li>
+  </ol>
+
+  <!-- text formatting -->
+  <b>ตัวหนา</b>
+  <strong>important text</strong>
+  <i>ตัวเอียง</i>
+  <em>เน้นข้อความ</em>
+  <mark>ไฮไลต์</mark>
+  <small>ตัวเล็ก</small>
+  <del>ข้อความที่ถูกลบ</del>
+  <ins>ขีดเส้นใต้</ins>
+  <sub>ตัวห้อย</sub>
+  <sup>ตัวยก</sup>
+
+  <!-- html form (การป้อนข้อมูลของผู้ใช้) -->
+  <form action="">
+    <fieldset> <!--เพิ่มเส้นครอบ-->
+      <legend>lable</legend> <!--กำหนดหัวข้อของกรอบ-->
+      <label for="fisrt name">First Name:</label>
+      <input type="text" name="Firstname" placeholder="Firstname"> <br>
+      <label for="fisrt name">last Name:</label>
+      <input type="text" name="lastname" placeholder="lastname"> <br>
+      <input type="button" value="submit"> <!--type มีหลายไทป์ให้เลือก-->
+    </fieldset>
+  </form>
+
+  <!-- การเลือกรายการ -->
+  <select name="cars" id="cars">
+    <option value="volvo">volov</option>
+    <option value="toyota" selected>toyota</option> <!--selected ตั้งเป็นค่าเริ่มต้น-->
+    <option value="bmw">bmw</option>
+  </select>
+
+  <!-- การเลือกรายการ โดยที่สามารถพิมพ์ได้ -->
+  <input list="browsers" name="Car">
+  <datalist id="browsers">
+    <option value="car1">
+    <option value="car2">
+    <option value="car3">
+  </datalist>
+
+  <div>
+    <textarea name="" id=""></textarea> <!--กล่องใส่ข้อความ-->
+    <button type="submit"></button> <!--ปุ่มยืนยันข้อความ-->
+  </div>
+
+  <!-- Block Elements -->
+  <!-- ขึ้นบรรทัดใหม่, ใช้ความกว้างเต็มหน้า 100% -->
+  <div>
+    <p>
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Harum, veritatis?
+    </p>
+
+    <p>
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Harum, veritatis?
+    </p>
+  </div>
+
+  <hr>
+
+  <!-- inline Elements -->
+  <!-- ไม่ขึ้นบรรทัดใหม่, ใช้ความกว้างตามข้อความ -->
+  <a href="#">Home</a>
+  <a href="#">contact</a>
+  <a href="#">about</a>
+
+  <!--Div ใช้สำหรับการว่างโครงสร้างให้หน้าเว็ป-->
+  <div> <!-- Parent Element (div ตัวนอกสุด) ให้มองเหมือนสร้างกล่อง 1 ใบ-->
+    <!--Child element-->
+    <h1>hello</h1>
+    <p>learn html</p>
+
+    <div>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    </div>
+  </div>
+
+  <!-- Class -->
+  <div class="container">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus odit cum totam laboriosam. Officia odio, dolore
+      iure facilis quas quos enim maxime iste ex ut consectetur eveniet consequatur dolorem obcaecati.</p>
+
+    <div class="box">
+
+    </div>
+
+    <div class="box">
+
+    </div>
+
+  </div>
+
+  <!--ID สามารถอ้างอิงไป css, js ได้ (id จำเป็นต้องมีแค่ตัวเดียว)-->
+  <div id="mybox">
+
+  </div>
+
+  <!--สร้างตัวแปรที่ชื่อ mybox-->
+  <script>
+    let mybox = document.getElementById("mybox");
+
+    mybox.addEventListener("click", function () {
+      alert("Hello world");
+    })
+  </script>
+
+
+</body>
+
+</html>
